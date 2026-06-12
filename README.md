@@ -9,8 +9,18 @@
 
 ## Install
 
+### Via NPX
+
 ```shell
 npx skills add TheDragonSkills/update-skills-description
+```
+
+### Via `llm/skills`
+
+You can also install and update skills using the [**llm/skills**](https://github.com/roxblnfk/skills) library:
+
+```bash
+composer skills:add TheDragonSkills/update-skills-description
 ```
 
 ## Usage
