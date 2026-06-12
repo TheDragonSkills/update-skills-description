@@ -1,0 +1,11 @@
+package:
+  manager: none
+
+data:
+  title: 'Update Skills Description'
+  description: 'by The Dragon Code'
+
+image:
+  parameters:
+    style: style_1
+    icon: book-open
